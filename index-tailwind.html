@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟินนมสด - Fin Nom Sod</title>
+    <!-- เรียกใช้งาน Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-pink-50 font-sans text-stone-800 antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-pink-600 p-4 shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="./logo.png" alt="Logo" class="h-10 bg-white rounded-full p-1" onerror="this.style.display='none'">
+                <div class="text-2xl font-bold text-white tracking-wider">ฟินนมสด</div>
+            </div>
+            <a href="#menu" class="text-pink-100 hover:text-white transition font-medium">ดูเมนู</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative py-24 px-6 text-center shadow-lg bg-cover bg-center" style="background-image: url('./บรรยากาศในร้าน/493940943_2527267730945907_8741123150059989016_n.jpg');">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-stone-900/60 z-0"></div>
+        
+        <div class="relative z-10 max-w-2xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 text-white drop-shadow-md">ดื่มด่ำความสุข กับนมสดแท้ๆ ทุกวัน</h1>
+            <p class="text-lg md:text-xl mb-8 text-pink-100 drop-shadow-sm">สัมผัสบรรยากาศอบอุ่น พร้อมเมนูของหวานและเครื่องดื่มที่คัดสรรมาอย่างดี</p>
+            <a href="#menu" class="inline-block bg-pink-500 hover:bg-pink-400 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:-translate-y-1">
+                ดูเมนูแนะนำเลย
+            </a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-pink-700">เมนูแนะนำของร้าน</h2>
+            <div class="w-16 h-1 bg-pink-500 mx-auto mt-3 rounded-full"></div>
+            <p class="mt-4 text-stone-500">เมนูซิกเนเจอร์ที่ใครมาก็ต้องสั่ง อร่อยถูกใจทั้งเครื่องดื่มและของหวาน</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Menu Item 1: นมชมพูเย็น -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-pink-100 hover:shadow-xl transition duration-300">
+                <img src="./เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" alt="นมชมพูเย็น" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold text-pink-800">นมชมพูเย็น</h3>
+                        <span class="text-pink-600 font-bold text-lg">฿69</span>
+                    </div>
+                    <p class="text-stone-500 mb-5 text-sm">นมชมพูหวานหอม ชื่นใจ หวานมันกำลังดี สูตรเฉพาะของร้านฟินนมสด</p>
+                    <button class="w-full bg-pink-600 hover:bg-pink-700 text-white font-semibold py-2.5 rounded-xl transition duration-300 shadow-sm">
+                        สั่งซื้อ
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 2: ปังปิ้งช็อกโกแลต -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-pink-100 hover:shadow-xl transition duration-300">
+                <img src="./เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" alt="ปังปิ้งช็อกโกแลต" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold text-pink-800">ปังปิ้งช็อกโกแลต</h3>
+                        <span class="text-pink-600 font-bold text-lg">฿69</span>
+                    </div>
+                    <p class="text-stone-500 mb-5 text-sm">ขนมปังปิ้งร้อนๆ กรอบนอกนุ่มใน ราดด้วยซอสช็อกโกแลตเข้มข้น</p>
+                    <button class="w-full bg-pink-600 hover:bg-pink-700 text-white font-semibold py-2.5 rounded-xl transition duration-300 shadow-sm">
+                        สั่งซื้อ
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 3: ปังเย็นเครื่องแน่น -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-pink-100 hover:shadow-xl transition duration-300">
+                <img src="./เมนูร้าน/492846847_2529634777375869_7035050521733813971_n.jpg" alt="ปังเย็นเครื่องแน่น" class="w-full h-56 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold text-pink-800">ปังเย็นเครื่องแน่น</h3>
+                        <span class="text-pink-600 font-bold text-lg">฿69</span>
+                    </div>
+                    <p class="text-stone-500 mb-5 text-sm">น้ำแข็งไสราดนมฉ่ำๆ ท็อปปิ้งจัดเต็ม ดับร้อนได้ดีเยี่ยม ทานเพลินสุดๆ</p>
+                    <button class="w-full bg-pink-600 hover:bg-pink-700 text-white font-semibold py-2.5 rounded-xl transition duration-300 shadow-sm">
+                        สั่งซื้อ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Footer Section (Adapted) -->
+    <section class="bg-white py-12 border-t border-pink-100">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h3 class="text-2xl font-bold text-pink-800 mb-4">แวะมาเติมความหวานได้ที่ร้าน</h3>
+            <p class="text-stone-600 mb-2"><span class="font-semibold text-pink-600">เวลาเปิด-ปิด:</span> เปิดทุกวัน 11:00 - 22:00 น.</p>
+            <p class="text-stone-600 mb-6"><span class="font-semibold text-pink-600">ติดต่อเรา:</span> โทร: 055-555-5555 | Facebook: ฟินนมสด</p>
+            <a href="https://maps.google.com" target="_blank" class="inline-block border-2 border-pink-500 text-pink-600 hover:bg-pink-50 font-bold py-2 px-6 rounded-full transition duration-300">
+                ดูแผนที่ร้าน
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pink-900 text-pink-200 text-center py-8">
+        <p class="text-sm">&copy; 2026 ฟินนมสด - Fin Nom Sod. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
